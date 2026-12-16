@@ -32,7 +32,7 @@
 
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{yb-book}
-[2026-12-01 17.44.09 YB Branded Book Style]
+[2026-12-16 16.39.58 YB Branded Book Style]
 
 
 
